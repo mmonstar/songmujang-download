@@ -1,0 +1,23 @@
+{
+ "plans": {
+  "month": {
+   "name": "1개월",
+   "price": 9900,
+   "days": 30
+  },
+  "year": {
+   "name": "1년",
+   "price": 99000,
+   "days": 365
+  }
+ },
+ "version": "0.4.0",
+ "win": {
+  "sha256": "180e8684546f69b5221cfa5287adb2bc6e6236eb69094b8e7b78d5ddad26dda8",
+  "url": "https://github.com/mmonstar/songmujang-download/releases/download/v0.4.0/songmujang-setup-0.4.0.exe"
+ },
+ "mac": {
+  "sha256": "5bd17fb0e1d47eb92f88c12dab509bbcc06b0a184ac3a2e63b1028447efe342f",
+  "url": "https://github.com/mmonstar/songmujang-download/releases/download/v0.4.0/songmujang-0.4.0.dmg"
+ }
+}
