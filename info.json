@@ -11,13 +11,13 @@
    "days": 365
   }
  },
- "version": "0.4.0",
+ "version": "0.5.1",
  "win": {
-  "sha256": "180e8684546f69b5221cfa5287adb2bc6e6236eb69094b8e7b78d5ddad26dda8",
-  "url": "https://github.com/mmonstar/songmujang-download/releases/download/v0.4.0/songmujang-setup-0.4.0.exe"
+  "sha256": "123ede557965e3c286379dbe6fe104736e2104f864e66acce525160e24a1a1e5",
+  "url": "https://github.com/mmonstar/songmujang-download/releases/download/v0.5.1/songmujang-setup-0.5.1.exe"
  },
  "mac": {
-  "sha256": "5bd17fb0e1d47eb92f88c12dab509bbcc06b0a184ac3a2e63b1028447efe342f",
-  "url": "https://github.com/mmonstar/songmujang-download/releases/download/v0.4.0/songmujang-0.4.0.dmg"
+  "sha256": "69d48ee34e37abc021ee51764c487fc1bfe1465f9d44f397c8a3a22e47e429d6",
+  "url": "https://github.com/mmonstar/songmujang-download/releases/download/v0.5.1/songmujang-0.5.1.dmg"
  }
 }
